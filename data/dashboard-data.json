@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T04:47:02.658545+00:00",
+  "last_updated": "2027-01-01T14:24:32.126979+00:00",
   "template": {
     "repo_url": "https://github.com/monarch-initiative/koza-ingest-template",
     "latest_commit": "1e35b56",
@@ -11,15 +11,15 @@
       "repo_url": "https://github.com/monarch-initiative/alliance-ingest",
       "status": "healthy",
       "last_release": {
-        "tag": "v2026-12-01",
-        "date": "2026-12-01T14:55:43+00:00",
-        "url": "https://github.com/monarch-initiative/alliance-ingest/releases/tag/v2026-12-01"
+        "tag": "v2027-01-01",
+        "date": "2027-01-01T05:56:32+00:00",
+        "url": "https://github.com/monarch-initiative/alliance-ingest/releases/tag/v2027-01-01"
       },
       "last_workflow_run": {
         "status": "completed",
         "conclusion": "success",
-        "date": "2026-12-01T14:49:08+00:00",
-        "url": "https://github.com/monarch-initiative/alliance-ingest/actions/runs/46671765843"
+        "date": "2027-01-01T05:45:37+00:00",
+        "url": "https://github.com/monarch-initiative/alliance-ingest/actions/runs/53096313962"
       },
       "koza_version": "2",
       "template_status": {
@@ -39,8 +39,8 @@
       "last_workflow_run": {
         "status": "completed",
         "conclusion": "failure",
-        "date": "2026-12-01T15:29:36+00:00",
-        "url": "https://github.com/monarch-initiative/bgee-ingest/actions/runs/46679711945"
+        "date": "2027-01-01T06:14:22+00:00",
+        "url": "https://github.com/monarch-initiative/bgee-ingest/actions/runs/53099191764"
       },
       "koza_version": "2",
       "template_status": {
@@ -53,15 +53,15 @@
       "repo_url": "https://github.com/monarch-initiative/biogrid-ingest",
       "status": "healthy",
       "last_release": {
-        "tag": "v2026-12-01",
-        "date": "2026-12-01T15:06:57+00:00",
-        "url": "https://github.com/monarch-initiative/biogrid-ingest/releases/tag/v2026-12-01"
+        "tag": "v2027-01-01",
+        "date": "2027-01-01T06:10:18+00:00",
+        "url": "https://github.com/monarch-initiative/biogrid-ingest/releases/tag/v2027-01-01"
       },
       "last_workflow_run": {
         "status": "completed",
         "conclusion": "success",
-        "date": "2026-12-01T15:04:38+00:00",
-        "url": "https://github.com/monarch-initiative/biogrid-ingest/actions/runs/46674756981"
+        "date": "2027-01-01T05:56:59+00:00",
+        "url": "https://github.com/monarch-initiative/biogrid-ingest/actions/runs/53097421821"
       },
       "koza_version": "2",
       "template_status": {
@@ -81,8 +81,8 @@
       "last_workflow_run": {
         "status": "completed",
         "conclusion": "failure",
-        "date": "2026-12-01T14:06:02+00:00",
-        "url": "https://github.com/monarch-initiative/clingen-ingest/actions/runs/46663531709"
+        "date": "2027-01-01T05:14:46+00:00",
+        "url": "https://github.com/monarch-initiative/clingen-ingest/actions/runs/53093161065"
       },
       "koza_version": "2",
       "template_status": {
@@ -135,17 +135,17 @@
     {
       "name": "cureid-ingest",
       "repo_url": "https://github.com/monarch-initiative/cureid-ingest",
-      "status": "failed",
+      "status": "healthy",
       "last_release": {
-        "tag": "2026-11-01",
-        "date": "2026-11-01T03:55:03+00:00",
-        "url": "https://github.com/monarch-initiative/cureid-ingest/releases/tag/2026-11-01"
+        "tag": "2027-01-01",
+        "date": "2027-01-01T05:02:37+00:00",
+        "url": "https://github.com/monarch-initiative/cureid-ingest/releases/tag/2027-01-01"
       },
       "last_workflow_run": {
         "status": "completed",
-        "conclusion": "failure",
-        "date": "2026-12-01T13:50:34+00:00",
-        "url": "https://github.com/monarch-initiative/cureid-ingest/actions/runs/46660664943"
+        "conclusion": "success",
+        "date": "2027-01-01T05:00:44+00:00",
+        "url": "https://github.com/monarch-initiative/cureid-ingest/actions/runs/53091722354"
       },
       "koza_version": "2",
       "template_status": {
@@ -200,15 +200,15 @@
       "repo_url": "https://github.com/monarch-initiative/go-ingest",
       "status": "healthy",
       "last_release": {
-        "tag": "2026-12-01",
-        "date": "2026-12-01T15:35:48+00:00",
-        "url": "https://github.com/monarch-initiative/go-ingest/releases/tag/2026-12-01"
+        "tag": "2027-01-01",
+        "date": "2027-01-01T06:32:17+00:00",
+        "url": "https://github.com/monarch-initiative/go-ingest/releases/tag/2027-01-01"
       },
       "last_workflow_run": {
         "status": "completed",
         "conclusion": "success",
-        "date": "2026-12-01T15:30:54+00:00",
-        "url": "https://github.com/monarch-initiative/go-ingest/actions/runs/46679982014"
+        "date": "2027-01-01T06:15:12+00:00",
+        "url": "https://github.com/monarch-initiative/go-ingest/actions/runs/53099277248"
       },
       "koza_version": "2",
       "template_status": {
@@ -242,15 +242,15 @@
       "repo_url": "https://github.com/monarch-initiative/loinc-ingest",
       "status": "healthy",
       "last_release": {
-        "tag": "2026-12-01",
-        "date": "2026-12-01T13:35:22+00:00",
-        "url": "https://github.com/monarch-initiative/loinc-ingest/releases/tag/2026-12-01"
+        "tag": "2027-01-01",
+        "date": "2027-01-01T04:55:53+00:00",
+        "url": "https://github.com/monarch-initiative/loinc-ingest/releases/tag/2027-01-01"
       },
       "last_workflow_run": {
         "status": "completed",
         "conclusion": "success",
-        "date": "2026-12-01T13:33:58+00:00",
-        "url": "https://github.com/monarch-initiative/loinc-ingest/actions/runs/46657673986"
+        "date": "2027-01-01T04:54:31+00:00",
+        "url": "https://github.com/monarch-initiative/loinc-ingest/actions/runs/53091115882"
       },
       "koza_version": "2",
       "template_status": {
@@ -305,15 +305,15 @@
       "repo_url": "https://github.com/monarch-initiative/mmrrc-ingest",
       "status": "healthy",
       "last_release": {
-        "tag": "2026-12-01",
-        "date": "2026-12-01T14:36:49+00:00",
-        "url": "https://github.com/monarch-initiative/mmrrc-ingest/releases/tag/2026-12-01"
+        "tag": "2027-01-01",
+        "date": "2027-01-01T05:47:35+00:00",
+        "url": "https://github.com/monarch-initiative/mmrrc-ingest/releases/tag/2027-01-01"
       },
       "last_workflow_run": {
         "status": "completed",
         "conclusion": "success",
-        "date": "2026-12-01T14:35:40+00:00",
-        "url": "https://github.com/monarch-initiative/mmrrc-ingest/actions/runs/46669171898"
+        "date": "2027-01-01T05:38:24+00:00",
+        "url": "https://github.com/monarch-initiative/mmrrc-ingest/actions/runs/53095596064"
       },
       "koza_version": "2",
       "template_status": {
@@ -345,7 +345,7 @@
     {
       "name": "omim-ingest",
       "repo_url": "https://github.com/monarch-initiative/omim-ingest",
-      "status": "healthy",
+      "status": "failed",
       "last_release": {
         "tag": "2026-12-01",
         "date": "2026-12-01T15:13:01+00:00",
@@ -353,9 +353,9 @@
       },
       "last_workflow_run": {
         "status": "completed",
-        "conclusion": "success",
-        "date": "2026-12-01T15:12:34+00:00",
-        "url": "https://github.com/monarch-initiative/omim-ingest/actions/runs/46676328387"
+        "conclusion": "failure",
+        "date": "2027-01-01T06:00:29+00:00",
+        "url": "https://github.com/monarch-initiative/omim-ingest/actions/runs/53097754062"
       },
       "koza_version": "2",
       "template_status": {
@@ -396,8 +396,8 @@
       "last_workflow_run": {
         "status": "completed",
         "conclusion": "success",
-        "date": "2026-05-13T23:00:06+00:00",
-        "url": "https://github.com/monarch-initiative/phenopacket-ingest/actions/runs/25831325940"
+        "date": "2026-10-10T03:22:18+00:00",
+        "url": "https://github.com/monarch-initiative/phenopacket-ingest/actions/runs/38020319466"
       },
       "koza_version": "2",
       "template_status": {
@@ -408,15 +408,15 @@
     {
       "name": "pombase-ingest",
       "repo_url": "https://github.com/monarch-initiative/pombase-ingest",
-      "status": "failed",
+      "status": "healthy",
       "last_release": {
-        "tag": "2026-12-01",
-        "date": "2026-12-01T12:51:06+00:00",
-        "url": "https://github.com/monarch-initiative/pombase-ingest/releases/tag/2026-12-01"
+        "tag": "2027-01-01",
+        "date": "2027-01-01T04:53:36+00:00",
+        "url": "https://github.com/monarch-initiative/pombase-ingest/releases/tag/2027-01-01"
       },
       "last_workflow_run": {
-        "status": "queued",
-        "conclusion": null,
+        "status": "completed",
+        "conclusion": "success",
         "date": "2027-01-01T04:29:48+00:00",
         "url": "https://github.com/monarch-initiative/pombase-ingest/actions/runs/53088634704"
       },
@@ -471,7 +471,7 @@
     {
       "name": "upheno-cross-species-ingest",
       "repo_url": "https://github.com/monarch-initiative/upheno-cross-species-ingest",
-      "status": "healthy",
+      "status": "failed",
       "last_release": {
         "tag": "2026-12-01",
         "date": "2026-12-01T14:49:00+00:00",
@@ -479,9 +479,9 @@
       },
       "last_workflow_run": {
         "status": "completed",
-        "conclusion": "success",
-        "date": "2026-12-01T14:48:11+00:00",
-        "url": "https://github.com/monarch-initiative/upheno-cross-species-ingest/actions/runs/46671579649"
+        "conclusion": "failure",
+        "date": "2027-01-01T05:44:52+00:00",
+        "url": "https://github.com/monarch-initiative/upheno-cross-species-ingest/actions/runs/53096230718"
       },
       "koza_version": "2",
       "template_status": {
@@ -494,15 +494,15 @@
       "repo_url": "https://github.com/monarch-initiative/xenbase-ingest",
       "status": "healthy",
       "last_release": {
-        "tag": "2026-12-01",
-        "date": "2026-12-01T15:44:52+00:00",
-        "url": "https://github.com/monarch-initiative/xenbase-ingest/releases/tag/2026-12-01"
+        "tag": "2027-01-01",
+        "date": "2027-01-01T06:29:13+00:00",
+        "url": "https://github.com/monarch-initiative/xenbase-ingest/releases/tag/2027-01-01"
       },
       "last_workflow_run": {
         "status": "completed",
         "conclusion": "success",
-        "date": "2026-12-01T15:44:05+00:00",
-        "url": "https://github.com/monarch-initiative/xenbase-ingest/actions/runs/46682632840"
+        "date": "2027-01-01T06:25:39+00:00",
+        "url": "https://github.com/monarch-initiative/xenbase-ingest/actions/runs/53100377110"
       },
       "koza_version": "2",
       "template_status": {
